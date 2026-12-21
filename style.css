@@ -127,23 +127,6 @@ section { padding: 88px 0; }
 .fact-row .k { font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #d4af37; font-weight: 600; padding-top: 3px; }
 .fact-row .v { color: #e8e4d8; font-size: 16px; }
 
-/* HER */
-.her {
-  background:
-    radial-gradient(ellipse 55% 60% at 50% 0%, rgba(212,175,55,0.10), transparent 65%),
-    #0d0b08;
-  text-align: center;
-}
-.her .rule { margin: 22px auto; background: linear-gradient(90deg, transparent, #d4af37, transparent); }
-.her .lead { margin: 0 auto; }
-.her-name {
-  font-family: 'Playfair Display', serif; font-style: italic;
-  font-size: clamp(40px, 6vw, 68px); color: #f5f1e6; line-height: 1.1; margin-top: 8px;
-}
-.her-name span { color: #d4af37; }
-.heart { font-size: 34px; margin-bottom: 6px; color: #d4af37; }
-.her .vows { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
-.her .vows .chip { font-size: 14px; padding: 9px 20px; }
 
 /* QUOTE */
 .quote { text-align: center; padding: 80px 0; }
